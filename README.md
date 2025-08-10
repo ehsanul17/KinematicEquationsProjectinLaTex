@@ -1,2 +1,2 @@
 # KinematicEquationsProjectinLaTex
-Basic LaTex project
+Beginner Level LaTex project
