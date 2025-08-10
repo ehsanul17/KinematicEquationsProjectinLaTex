@@ -1,0 +1,2 @@
+# KinematicEquationsProjectinLaTex
+Basic LaTex project
