@@ -1,0 +1,81 @@
+\documentclass{article}
+ \usepackage{graphicx}
+\begin{document}
+  
+  \title{Derivation and Application of Kinematic Equations under Constant Acceleration}
+  \date{\today}
+  \author{Md Ehsanul Islam}
+  \maketitle
+  \tableofcontents
+  \newpage
+  \newpage
+\section*{Abstract}
+\par This paper derives the fundamental kinematic equations for motion under constant acceleration and presents a simple numerical example. These equations are widely applicable in classical mechanics and engineering for analyzing uniformly accelerated motion.\\
+\section{Introduction}
+\par Motion under constant acceleration is common in physics and engineering, such as free-fall and uniformly accelerating vehicles. Understanding this motion is essential for predicting physical behavior and designing mechanical and transportation systems. This paper focuses on deriving the key equations describing such motion.
+\section{Theory \& Derivation}
+\par The following variables are defined for one-dimensional motion:
+\begin{itemize}
+	\item u:Initial Velocity
+	\item v:Final Velocity
+	\item a:Constant acceleration
+	\item t:Time elapsed
+	\item s:Displacement
+	\end{itemize}
+	\par The three fundamental kinematic equations are:\\
+	\begin{equation}
+	  v=u+at
+\end{equation}
+	\begin{equation}
+	  s=ut+\frac{1}{2}at^2
+\end{equation}
+\begin{equation}
+		 v^2=u^2+2as
+\end{equation}
+\section{Numerical Example}
+\par Consider an object with initial velocity $u = 5 m/s^2$,accelerating uniformly at $a=2 m/s^2$ for a time duration of $ t=4s$\\
+\\Calculate the final velocity using the first equation:\\\\
+$v = u+at =5+2\times4=13m/s$\\\\
+Calculate the displacement using the second equation:\\\\
+$s=ut+\frac{1}{2}at^2=5\times4+\frac{1}{2}\times2\times4^2$\\\\
+
+\section{Table}
+\begin{table}[h]
+\centering
+\begin{tabular}{|r | c | l|}
+	
+	\hline
+	Time(s) & Velocity(m/s) & Displacement(m)\\
+	\hline
+	0 & 5 & 0 \\
+	\hline
+	2 & 9 & 14 \\
+	\hline
+	4 & 13 & 36 \\
+	\hline
+
+\end{tabular}
+\caption{Time vs Velocity and Displacement data}
+\label{tab:time_velocity_displacement}
+
+\end{table}
+\begin{figure}[h]
+	\centering
+	\includegraphics[width=0.5\textwidth]{Image/Picture4.png}
+	\caption{Velocity vs Time graph for constant acceleration}
+	\label{fig:vel_time}
+\end{figure}
+
+\section{Discussion}
+\par The kinematic equations accurately predict the final velocity and displacement for motion under constant acceleration. While real-world conditions such as friction and air resistance may cause deviations, these equations provide a solid theoretical framework useful in many practical applications.\\
+\section{Conclusion}
+\par In this paper, the three fundamental kinematic equations for motion under constant acceleration were derived and demonstrated with a numerical example. These equations are essential tools for solving a variety of problems in physics and engineering involving uniformly accelerated motion.\\
+
+\section*{References}
+
+\begin{enumerate}
+	\item Halliday, D., Resnick, R., and Walker, J., \textit{Fundamentals of Physics}, 10th edition, Wiley, 2013.
+	\item Tipler, P. A., \textit{Physics for Scientists and Engineers}, 6th edition, W. H. Freeman, 2007.
+	\item Serway, R. A., and Jewett, J. W., \textit{Physics for Scientists and Engineers}, 9th edition, Cengage Learning, 2013.
+\end{enumerate}
+\end{document}
